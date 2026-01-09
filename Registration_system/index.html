@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Form</title>
+    <style>
+        body { font-family: Arial; padding: 20px; }
+        input, select { display: block; margin: 10px 0; padding: 8px; width: 250px; }
+        .error { color: red; font-size: 12px; }
+        .success { color: green; font-size: 14px; }
+        button { padding: 10px 20px; }
+    </style>
+</head>
+<body>
+
+<h2>Registration Form</h2>
+
+<form id="regForm">
+
+    <input type="text" id="firstName" placeholder="First Name">
+    <span class="error" id="firstNameError"></span>
+
+    <input type="text" id="lastName" placeholder="Last Name">
+    <span class="error" id="lastNameError"></span>
+
+    <input type="email" id="email" placeholder="Email">
+    <span class="error" id="emailError"></span>
+
+    <input type="text" id="phone" placeholder="Phone Number">
+    <span class="error" id="phoneError"></span>
+
+    <select id="country">
+        <option value="">Select Country</option>
+        <option value="IN">India</option>
+        <option value="US">USA</option>
+    </select>
+
+    <select id="state">
+        <option value="">Select State</option>
+    </select>
+
+    <select id="city">
+        <option value="">Select City</option>
+    </select>
+
+    <input type="password" id="password" placeholder="Password">
+    <span class="error" id="passwordError"></span>
+
+    <input type="password" id="confirmPassword" placeholder="Confirm Password">
+    <span class="error" id="confirmPasswordError"></span>
+
+    <label>
+        <input type="checkbox" id="terms"> Accept Terms & Conditions
+    </label>
+    <span class="error" id="termsError"></span>
+
+    <button type="button" id="submitBtn">Register</button>
+
+</form>
+
+<p id="successMsg" class="success"></p>
+
+<script src="script.js"></script>
+</body>
+</html>
